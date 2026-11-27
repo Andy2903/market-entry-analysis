@@ -7,7 +7,7 @@ Entering a competitive beauty e-commerce market requires data-driven clarity on 
 Using consolidated multi-channel campaign data across two major beauty retail competitors, this project standardizes raw records in **Python**, builds a relational analytics layer in **SQL Server**, and delivers an executive **Power BI** dashboard. The ultimate goal is to identify high-ROI marketing channels, optimal campaign durations, and funnel drop-off bottlenecks to guide launch strategy.
 
 ## Dashboard Preview
-<img width="1347" height="806" alt="image" src="https://github.com/user-attachments/assets/3c9b4d3f-eb78-4c69-9fe0-095df9f0022d" />
+<img width="1352" height="807" alt="image" src="https://github.com/user-attachments/assets/92b7a697-af82-4238-8dd8-036e2aec8e60" />
 
 ## 🛠️ Tech Stack & Project Workflow
 * **Data Cleaning & ETL (Python):**
